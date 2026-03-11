@@ -1,0 +1,30 @@
+[0.013s] Invoking command in '/home/yx/snake_game_ws/build/ros2_snake_qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yx/snake_game_ws/build/ros2_snake_qt -- -j2 -l2
+[0.080s] [  0%] Built target snake_qt_autogen_timestamp_deps
+[0.139s] [ 16%] [34m[1mAutomatic MOC and UIC for target snake_qt[0m
+[0.192s] [ 16%] Built target snake_qt_autogen
+[0.288s] [ 33%] [32mBuilding CXX object CMakeFiles/snake_qt.dir/src/snake_game.cpp.o[0m
+[9.002s] [ 50%] [32m[1mLinking CXX executable snake_qt[0m
+[10.232s] [100%] Built target snake_qt
+[10.265s] Invoked command in '/home/yx/snake_game_ws/build/ros2_snake_qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yx/snake_game_ws/build/ros2_snake_qt -- -j2 -l2
+[10.290s] Invoking command in '/home/yx/snake_game_ws/build/ros2_snake_qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yx/snake_game_ws/build/ros2_snake_qt
+[10.307s] -- Install configuration: ""
+[10.307s] -- Installing: /home/yx/snake_game_ws/install/ros2_snake_qt/lib/ros2_snake_qt/snake_qt
+[10.314s] -- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/ros2_snake_qt/lib/ros2_snake_qt/snake_qt" to ""
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/launch
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/launch/snake.launch.py
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ament_index/resource_index/package_run_dependencies/ros2_snake_qt
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ament_index/resource_index/parent_prefix_path/ros2_snake_qt
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/environment/ament_prefix_path.sh
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/environment/ament_prefix_path.dsv
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/environment/path.sh
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/environment/path.dsv
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/local_setup.bash
+[10.314s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/local_setup.sh
+[10.316s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/local_setup.zsh
+[10.316s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/local_setup.dsv
+[10.316s] -- Installing: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/package.dsv
+[10.316s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ament_index/resource_index/packages/ros2_snake_qt
+[10.317s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/cmake/ros2_snake_qtConfig.cmake
+[10.317s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/cmake/ros2_snake_qtConfig-version.cmake
+[10.317s] -- Up-to-date: /home/yx/snake_game_ws/install/ros2_snake_qt/share/ros2_snake_qt/package.xml
+[10.326s] Invoked command in '/home/yx/snake_game_ws/build/ros2_snake_qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yx/snake_game_ws/build/ros2_snake_qt
