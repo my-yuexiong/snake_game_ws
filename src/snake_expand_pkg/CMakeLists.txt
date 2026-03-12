@@ -14,8 +14,10 @@ find_package(rclcpp REQUIRED)
 find_package(snake_game_interfaces REQUIRED)
 
 add_executable(snake_logger src/snake_direction_log.cpp)
+add_executable(food_move src/food_pose_change.cpp)
 
 ament_target_dependencies(snake_logger rclcpp snake_game_interfaces)
+ament_target_dependencies(food_move rclcpp snake_game_interfaces)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -31,6 +33,7 @@ endif()
 
 install(TARGETS
   snake_logger
+  food_move
   DESTINATION lib/${PROJECT_NAME}
 )
 

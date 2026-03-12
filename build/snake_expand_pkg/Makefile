@@ -210,6 +210,43 @@ snake_logger/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_logger.dir/build.make CMakeFiles/snake_logger.dir/build
 .PHONY : snake_logger/fast
 
+#=============================================================================
+# Target rules for targets named food_move
+
+# Build rule for target.
+food_move: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 food_move
+.PHONY : food_move
+
+# fast build rule for target.
+food_move/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/food_move.dir/build.make CMakeFiles/food_move.dir/build
+.PHONY : food_move/fast
+
+src/food_pose_change.o: src/food_pose_change.cpp.o
+.PHONY : src/food_pose_change.o
+
+# target to build an object file
+src/food_pose_change.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/food_move.dir/build.make CMakeFiles/food_move.dir/src/food_pose_change.cpp.o
+.PHONY : src/food_pose_change.cpp.o
+
+src/food_pose_change.i: src/food_pose_change.cpp.i
+.PHONY : src/food_pose_change.i
+
+# target to preprocess a source file
+src/food_pose_change.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/food_move.dir/build.make CMakeFiles/food_move.dir/src/food_pose_change.cpp.i
+.PHONY : src/food_pose_change.cpp.i
+
+src/food_pose_change.s: src/food_pose_change.cpp.s
+.PHONY : src/food_pose_change.s
+
+# target to generate assembly for a file
+src/food_pose_change.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/food_move.dir/build.make CMakeFiles/food_move.dir/src/food_pose_change.cpp.s
+.PHONY : src/food_pose_change.cpp.s
+
 src/snake_direction_log.o: src/snake_direction_log.cpp.o
 .PHONY : src/snake_direction_log.o
 
@@ -249,7 +286,11 @@ help:
 	@echo "... test"
 	@echo "... snake_expand_pkg_uninstall"
 	@echo "... uninstall"
+	@echo "... food_move"
 	@echo "... snake_logger"
+	@echo "... src/food_pose_change.o"
+	@echo "... src/food_pose_change.i"
+	@echo "... src/food_pose_change.s"
 	@echo "... src/snake_direction_log.o"
 	@echo "... src/snake_direction_log.i"
 	@echo "... src/snake_direction_log.s"

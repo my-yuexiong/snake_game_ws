@@ -1,0 +1,27 @@
+[0.032s] Invoking command in '/home/yx/snake_game_ws/build/snake_expand_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yx/snake_game_ws/build/snake_expand_pkg -- -j2 -l2
+[0.153s] [ 50%] Built target snake_logger
+[0.154s] [ 75%] [32mBuilding CXX object CMakeFiles/food_move.dir/src/food_pose_change.cpp.o[0m
+[5.621s] [100%] [32m[1mLinking CXX executable food_move[0m
+[5.827s] [100%] Built target food_move
+[5.902s] Invoked command in '/home/yx/snake_game_ws/build/snake_expand_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/yx/snake_game_ws/build/snake_expand_pkg -- -j2 -l2
+[5.998s] Invoking command in '/home/yx/snake_game_ws/build/snake_expand_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yx/snake_game_ws/build/snake_expand_pkg
+[6.065s] -- Install configuration: ""
+[6.080s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/lib/snake_expand_pkg/snake_logger
+[6.080s] -- Installing: /home/yx/snake_game_ws/install/snake_expand_pkg/lib/snake_expand_pkg/food_move
+[6.081s] -- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_expand_pkg/lib/snake_expand_pkg/food_move" to ""
+[6.081s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/ament_index/resource_index/package_run_dependencies/snake_expand_pkg
+[6.082s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/ament_index/resource_index/parent_prefix_path/snake_expand_pkg
+[6.082s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/environment/ament_prefix_path.sh
+[6.082s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/environment/ament_prefix_path.dsv
+[6.082s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/environment/path.sh
+[6.087s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/environment/path.dsv
+[6.087s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/local_setup.bash
+[6.087s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/local_setup.sh
+[6.087s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/local_setup.zsh
+[6.088s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/local_setup.dsv
+[6.088s] -- Installing: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/package.dsv
+[6.088s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/ament_index/resource_index/packages/snake_expand_pkg
+[6.088s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/cmake/snake_expand_pkgConfig.cmake
+[6.088s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/cmake/snake_expand_pkgConfig-version.cmake
+[6.088s] -- Up-to-date: /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/package.xml
+[6.088s] Invoked command in '/home/yx/snake_game_ws/build/snake_expand_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/yx/snake_game_ws/build/snake_expand_pkg

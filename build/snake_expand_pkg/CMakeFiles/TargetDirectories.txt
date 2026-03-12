@@ -1,6 +1,7 @@
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/uninstall.dir
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/snake_expand_pkg_uninstall.dir
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/snake_logger.dir
+/home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/food_move.dir
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/test.dir
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/edit_cache.dir
 /home/yx/snake_game_ws/build/snake_expand_pkg/CMakeFiles/rebuild_cache.dir

@@ -36,13 +36,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 32,
+				"line" : 34,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 37,
+				"line" : 40,
 				"parent" : 0
 			},
 			{
@@ -232,7 +232,7 @@
 				"snake_logger"
 			],
 			"targetId" : "snake_logger::@6890427a1f51a3e7e1df",
-			"targetIndex" : 1,
+			"targetIndex" : 2,
 			"type" : "target"
 		},
 		{
@@ -241,7 +241,30 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "snake_logger::@6890427a1f51a3e7e1df",
-				"index" : 1
+				"index" : 2
+			},
+			"destination" : "lib/snake_expand_pkg",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/snake_expand_pkg",
+			"paths" : 
+			[
+				"food_move"
+			],
+			"targetId" : "food_move::@6890427a1f51a3e7e1df",
+			"targetIndex" : 0,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "food_move::@6890427a1f51a3e7e1df",
+				"index" : 0
 			},
 			"destination" : "lib/snake_expand_pkg",
 			"type" : "cxxModuleBmi"

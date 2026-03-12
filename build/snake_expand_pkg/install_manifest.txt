@@ -1,4 +1,5 @@
 /home/yx/snake_game_ws/install/snake_expand_pkg/lib/snake_expand_pkg/snake_logger
+/home/yx/snake_game_ws/install/snake_expand_pkg/lib/snake_expand_pkg/food_move
 /home/yx/snake_game_ws/install/snake_expand_pkg/share/ament_index/resource_index/package_run_dependencies/snake_expand_pkg
 /home/yx/snake_game_ws/install/snake_expand_pkg/share/ament_index/resource_index/parent_prefix_path/snake_expand_pkg
 /home/yx/snake_game_ws/install/snake_expand_pkg/share/snake_expand_pkg/environment/ament_prefix_path.sh
