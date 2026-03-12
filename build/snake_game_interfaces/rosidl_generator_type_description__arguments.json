@@ -1,0 +1,12 @@
+{
+  "package_name": "snake_game_interfaces",
+  "output_dir": "/home/yx/snake_game_ws/build/snake_game_interfaces/rosidl_generator_type_description/snake_game_interfaces",
+  "idl_tuples": [
+    "/home/yx/snake_game_ws/build/snake_game_interfaces/rosidl_adapter/snake_game_interfaces:msg/Logger.idl",
+    "/home/yx/snake_game_ws/build/snake_game_interfaces/rosidl_adapter/snake_game_interfaces:srv/FoodPose.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

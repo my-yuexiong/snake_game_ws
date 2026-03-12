@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7e0b9615fabc8e80ef6a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "snake_game_interfaces__py",
+					"jsonFile" : "directory-snake_game_interfaces__py-0e91720aabbd3d61ee36.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/yx/snake_game_ws/build/snake_game_interfaces/snake_game_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "snake_game_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_snake_game_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_snake_game_interfaces_egg-3ebe10d7d69e39f0d9df.json",
+					"name" : "ament_cmake_python_build_snake_game_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_snake_game_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_snake_game_interfaces-fb66d0904951f4cc2a78.json",
+					"name" : "ament_cmake_python_copy_snake_game_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces-a36e950b4a11425e618d.json",
+					"name" : "snake_game_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__cpp-ac02680d134a18c2a808.json",
+					"name" : "snake_game_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "snake_game_interfaces__py::@7f3023db2d8507aa1a13",
+					"jsonFile" : "target-snake_game_interfaces__py-39da8a44e92d5195e25b.json",
+					"name" : "snake_game_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_generator_c-b92ff0f2fe0a8195f784.json",
+					"name" : "snake_game_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_generator_py-434845fa7fef8b382d6c.json",
+					"name" : "snake_game_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_generator_type_description-a3510cf816b8cb31a22f.json",
+					"name" : "snake_game_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_c-2db56f3f46775b88fdfc.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_cpp-82558f400a23fa66700b.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_fastrtps_c-ddf861fda0e44fb324e4.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_fastrtps_cpp-451b0caa685a08ae1538.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_introspection_c-625bef85b16f4ecc8180.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces__rosidl_typesupport_introspection_cpp-0fa4d9cdfca22d68f21f.json",
+					"name" : "snake_game_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces_s__rosidl_typesupport_c-2bf62d72bf4f93219091.json",
+					"name" : "snake_game_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces_s__rosidl_typesupport_fastrtps_c-7db457afda495b1fee30.json",
+					"name" : "snake_game_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces_s__rosidl_typesupport_introspection_c-830d8ac0dd8089c91c71.json",
+					"name" : "snake_game_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "snake_game_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-snake_game_interfaces_uninstall-534dc2a9e5d01a0768b6.json",
+					"name" : "snake_game_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bcbf28b76741a4a3461e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yx/snake_game_ws/build/snake_game_interfaces",
+		"source" : "/home/yx/snake_game_ws/src/snake_game_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

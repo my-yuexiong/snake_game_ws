@@ -17,6 +17,7 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(std_srvs REQUIRED)
+find_package(snake_game_interfaces REQUIRED)
 find_package(Qt5 REQUIRED COMPONENTS Widgets)
 
 include_directories(include)
@@ -27,7 +28,7 @@ add_executable(snake_qt
   include/ros2_snake_qt/snake_game.h
 )
 
-ament_target_dependencies(snake_qt rclcpp std_msgs std_srvs)
+ament_target_dependencies(snake_qt rclcpp std_msgs std_srvs snake_game_interfaces)
 target_link_libraries(snake_qt Qt5::Widgets)
 
 if(BUILD_TESTING)

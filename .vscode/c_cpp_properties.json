@@ -6,7 +6,8 @@
                 "${workspaceFolder}/**",
                 "/usr/include/x86_64-linux-gnu/qt5/**",
                 "/opt/ros/jazzy/include/**",
-                "${workspaceFolder}/src/ros2_snake_qt/include"
+                "${workspaceFolder}/install/snake_game_interfaces/include/**",
+                "${workspaceFolder}/src/ros2_snake_qt/include/**"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/gcc",

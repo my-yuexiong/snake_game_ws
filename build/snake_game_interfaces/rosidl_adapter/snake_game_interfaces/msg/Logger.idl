@@ -1,0 +1,14 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from snake_game_interfaces/msg/Logger.msg
+// generated code does not contain a copyright notice
+
+
+module snake_game_interfaces {
+  module msg {
+    struct Logger {
+      string direction;
+
+      int32 score;
+    };
+  };
+};

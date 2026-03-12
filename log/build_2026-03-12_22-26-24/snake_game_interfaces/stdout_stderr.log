@@ -1,0 +1,282 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (7.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/yx/snake_game_ws/build/snake_game_interfaces
+[  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  2%] Built target snake_game_interfaces__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_copy_snake_game_interfaces
+[  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  4%] Built target snake_game_interfaces__cpp
+[  6%] [34m[1mGenerating C code for ROS interfaces[0m
+[  9%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__description.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__type_support.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__description.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o[0m
+[ 22%] [32m[1mLinking C shared library libsnake_game_interfaces__rosidl_generator_c.so[0m
+[ 22%] Built target snake_game_interfaces__rosidl_generator_c
+running egg_info
+creating snake_game_interfaces.egg-info
+writing snake_game_interfaces.egg-info/PKG-INFO
+writing dependency_links to snake_game_interfaces.egg-info/dependency_links.txt
+writing top-level names to snake_game_interfaces.egg-info/top_level.txt
+writing manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'
+reading manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'
+[ 22%] Built target ament_cmake_python_build_snake_game_interfaces_egg
+[ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/snake_game_interfaces/msg/logger__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/snake_game_interfaces/srv/food_pose__type_support.cpp.o[0m
+[ 31%] [32m[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_cpp.so[0m
+[ 31%] Built target snake_game_interfaces__rosidl_typesupport_cpp
+[ 34%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/snake_game_interfaces/msg/detail/logger__type_support_c.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/snake_game_interfaces/srv/detail/food_pose__type_support_c.cpp.o[0m
+[ 40%] [32m[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[ 40%] Built target snake_game_interfaces__rosidl_typesupport_fastrtps_c
+[ 43%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/snake_game_interfaces/msg/detail/dds_fastrtps/logger__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/snake_game_interfaces/srv/detail/dds_fastrtps/food_pose__type_support.cpp.o[0m
+[ 50%] [32m[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 50%] Built target snake_game_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 52%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 54%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__type_support.c.o[0m
+[ 56%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o[0m
+[ 59%] [32m[1mLinking C shared library libsnake_game_interfaces__rosidl_typesupport_introspection_c.so[0m
+[ 59%] Built target snake_game_interfaces__rosidl_typesupport_introspection_c
+[ 61%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/snake_game_interfaces/msg/logger__type_support.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/snake_game_interfaces/srv/food_pose__type_support.cpp.o[0m
+[ 68%] [32m[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_c.so[0m
+[ 68%] Built target snake_game_interfaces__rosidl_typesupport_c
+[ 70%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/snake_game_interfaces/msg/detail/logger__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/snake_game_interfaces/srv/detail/food_pose__type_support.cpp.o[0m
+[ 77%] [32m[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[ 77%] Built target snake_game_interfaces__rosidl_typesupport_introspection_cpp
+[ 77%] Built target snake_game_interfaces
+[ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 79%] Built target snake_game_interfaces__py
+[ 81%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/rosidl_generator_py/snake_game_interfaces/msg/_logger_s.c.o[0m
+[ 84%] [32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/rosidl_generator_py/snake_game_interfaces/srv/_food_pose_s.c.o[0m
+[ 86%] [32m[1mLinking C shared library libsnake_game_interfaces__rosidl_generator_py.so[0m
+[ 86%] Built target snake_game_interfaces__rosidl_generator_py
+[ 88%] [32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 90%] [32m[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[ 90%] Built target snake_game_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 93%] [32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 95%] [32m[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[ 95%] Built target snake_game_interfaces_s__rosidl_typesupport_introspection_c
+[ 97%] [32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so[0m
+[100%] Built target snake_game_interfaces_s__rosidl_typesupport_c
+-- Install configuration: ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/rosidl_interfaces/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.json
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.json
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/logger.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__description.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__functions.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__functions.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__struct.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/food_pose.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__functions.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__description.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__struct.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__functions.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/library_path.sh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/library_path.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/logger.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__struct.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__traits.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__builder.hpp
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__traits.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__struct.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__builder.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/food_pose.hpp
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/dds_fastrtps
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/dds_fastrtps
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_introspection_c.h
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.cpp
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv
+-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.cpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/pythonpath.sh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/pythonpath.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger_s.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger.py
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/__init__.py
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose.py
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose_s.c
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/__init__.py
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/__init__.py
+Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces'...
+Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/__init__.py'...
+Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg'...
+Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/__init__.py'...
+Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger.py'...
+Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv'...
+Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/__init__.py'...
+Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose.py'...
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.idl
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.idl
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.msg
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.srv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/package_run_dependencies/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/parent_prefix_path/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/ament_prefix_path.sh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/ament_prefix_path.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/path.sh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/path.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.bash
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.sh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.zsh
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/package.dsv
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/packages/snake_game_interfaces
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfacesConfig.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfacesConfig-version.cmake
+-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/package.xml

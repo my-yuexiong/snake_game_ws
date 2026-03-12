@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "snake_game_interfaces/msg/Logger",
+      "fields": [
+        {
+          "name": "direction",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "score",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "snake_game_interfaces/msg/Logger",
+      "hash_string": "RIHS01_a6a0d2149d727f0848771bee0fa286f4c03825d0f3315fa64d72bb4443305bb9"
+    }
+  ]
+}

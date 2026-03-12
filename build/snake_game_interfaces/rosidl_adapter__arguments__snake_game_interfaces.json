@@ -1,0 +1,7 @@
+{
+  "package_name": "snake_game_interfaces",
+  "non_idl_tuples": [
+    "/home/yx/snake_game_ws/src/snake_game_interfaces:msg/Logger.msg",
+    "/home/yx/snake_game_ws/src/snake_game_interfaces:srv/FoodPose.srv"
+  ]
+}

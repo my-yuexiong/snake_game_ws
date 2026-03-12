@@ -144,6 +144,12 @@ snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_fastrtps_cpp.so
 snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_introspection_cpp.so
 snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_cpp.so
 snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_generator_py.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_c.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_cpp.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_py.so
 snake_qt: /usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.13
 snake_qt: /opt/ros/jazzy/lib/liblibstatistics_collector.so
 snake_qt: /opt/ros/jazzy/lib/librcl.so
@@ -187,6 +193,8 @@ snake_qt: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_c.so
 snake_qt: /opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_c.so
 snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_typesupport_c.so
 snake_qt: /opt/ros/jazzy/lib/libstd_srvs__rosidl_generator_c.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_c.so
+snake_qt: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_c.so
 snake_qt: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so
 snake_qt: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_c.so
 snake_qt: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_cpp.so

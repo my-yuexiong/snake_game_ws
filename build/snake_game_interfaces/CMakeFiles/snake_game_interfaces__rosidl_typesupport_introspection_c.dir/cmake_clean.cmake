@@ -1,0 +1,17 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__type_support.c.o"
+  "CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__type_support.c.o.d"
+  "CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o"
+  "CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o.d"
+  "libsnake_game_interfaces__rosidl_typesupport_introspection_c.pdb"
+  "libsnake_game_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__type_support.c"
+  "rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

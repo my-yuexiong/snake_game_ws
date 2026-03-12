@@ -18,20 +18,26 @@ SnakeGame::SnakeGame(std::shared_ptr<rclcpp::Node> node, QWidget *parent)
 
     spawnFood();
 
-    dir_pub = node->create_publisher<std_msgs::msg::String>(
-        "/snake_direction", 10);
+    direction_publisher = node->create_publisher<snake_game_interfaces::msg::Logger>("snake_direction", 10);
 
-    reset_srv = node->create_service<std_srvs::srv::Empty>(
-        "/reset_game",
-        [this](
-        const std::shared_ptr<std_srvs::srv::Empty::Request>,
-        std::shared_ptr<std_srvs::srv::Empty::Response>)
+    food_pose_service = node->create_service<snake_game_interfaces::srv::FoodPose>("food_pose", [this](
+        const std::shared_ptr<snake_game_interfaces::srv::FoodPose::Request> request,
+        std::shared_ptr<snake_game_interfaces::srv::FoodPose::Response> response
+    ){
+        if(request->food_x < 0 || request->food_x > grid_size || request->food_y < 0 || request->food_y > grid_size)
         {
-            resetGame();
-        });
+            response->result = snake_game_interfaces::srv::FoodPose::Response::FAIL;
+        }
+        else
+        {
+            food.x = request->food_x;
+            food.y = request->food_y;
+            response->result = snake_game_interfaces::srv::FoodPose::Response::SUCCESS;
+        }
+    });
 
-    int speed = 500;
-    node->declare_parameter("game_speed", 500);
+    int speed = 250;
+    node->declare_parameter("game_speed", 250);
     speed = node->get_parameter("game_speed").as_int();
 
     connect(&timer, &QTimer::timeout, this, &SnakeGame::gameLoop);
@@ -109,10 +115,10 @@ void SnakeGame::publishDirection(const std::string &dir)
 {
     direction = dir;
 
-    auto msg = std_msgs::msg::String();
-    msg.data = dir;
-
-    dir_pub->publish(msg);
+    auto msg = snake_game_interfaces::msg::Logger();
+    msg.direction = dir;
+    msg.score = score;
+    direction_publisher->publish(msg);
 }
 
 void SnakeGame::paintEvent(QPaintEvent *)

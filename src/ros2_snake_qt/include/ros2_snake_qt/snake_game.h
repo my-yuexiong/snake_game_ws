@@ -5,8 +5,8 @@
 #include <vector>
 
 #include "rclcpp/rclcpp.hpp"
-#include "std_msgs/msg/string.hpp"
-#include "std_srvs/srv/empty.hpp"
+#include "snake_game_interfaces/msg/logger.hpp"
+#include "snake_game_interfaces/srv/food_pose.hpp"
 
 struct Point
 {
@@ -46,6 +46,6 @@ private:
     QTimer timer;
 
     rclcpp::Node::SharedPtr node;
-    rclcpp::Publisher<std_msgs::msg::String>::SharedPtr dir_pub;
-    rclcpp::Service<std_srvs::srv::Empty>::SharedPtr reset_srv;
+    rclcpp::Service<snake_game_interfaces::srv::FoodPose>::SharedPtr food_pose_service;
+    rclcpp::Publisher<snake_game_interfaces::msg::Logger>::SharedPtr direction_publisher;
 };

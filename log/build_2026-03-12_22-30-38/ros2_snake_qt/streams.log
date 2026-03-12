@@ -1,0 +1,46 @@
+[0.016s] Invoking command in '/home/yx/snake_game_ws/build/ros2_snake_qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yx/snake_game_ws/src/ros2_snake_qt -DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/ros2_snake_qt
+[0.161s] -- The C compiler identification is GNU 13.3.0
+[0.245s] -- The CXX compiler identification is GNU 13.3.0
+[0.275s] -- Detecting C compiler ABI info
+[0.410s] -- Detecting C compiler ABI info - done
+[0.421s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.422s] -- Detecting C compile features
+[0.422s] -- Detecting C compile features - done
+[0.435s] -- Detecting CXX compiler ABI info
+[0.671s] -- Detecting CXX compiler ABI info - done
+[0.678s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.678s] -- Detecting CXX compile features
+[0.679s] -- Detecting CXX compile features - done
+[0.694s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.837s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.992s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.067s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.086s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.115s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.139s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.257s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.264s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.410s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.454s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.477s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.571s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.592s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[1.625s] [31mCMake Error at CMakeLists.txt:20 (find_package):
+[1.625s]   By not providing "Findsnake_game_interfaces.cmake" in CMAKE_MODULE_PATH
+[1.625s]   this project has asked CMake to find a package configuration file provided
+[1.625s]   by "snake_game_interfaces", but CMake did not find one.
+[1.625s] 
+[1.625s]   Could not find a package configuration file provided by
+[1.626s]   "snake_game_interfaces" with any of the following names:
+[1.626s] 
+[1.626s]     snake_game_interfacesConfig.cmake
+[1.626s]     snake_game_interfaces-config.cmake
+[1.626s] 
+[1.626s]   Add the installation prefix of "snake_game_interfaces" to CMAKE_PREFIX_PATH
+[1.626s]   or set "snake_game_interfaces_DIR" to a directory containing one of the
+[1.626s]   above files.  If "snake_game_interfaces" provides a separate development
+[1.626s]   package or SDK, be sure it has been installed.
+[1.626s] 
+[1.626s] [0m
+[1.626s] -- Configuring incomplete, errors occurred!
+[1.656s] Invoked command in '/home/yx/snake_game_ws/build/ros2_snake_qt' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yx/snake_game_ws/src/ros2_snake_qt -DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/ros2_snake_qt

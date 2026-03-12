@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "snake_game_interfaces/srv/FoodPose_Response",
+      "fields": [
+        {
+          "name": "result",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "snake_game_interfaces/srv/FoodPose_Response",
+      "hash_string": "RIHS01_ef6f13dc3bd27cf5f62068ac5a415c6d41c73b4c795a9cf66fc5b043e9652da8"
+    }
+  ]
+}

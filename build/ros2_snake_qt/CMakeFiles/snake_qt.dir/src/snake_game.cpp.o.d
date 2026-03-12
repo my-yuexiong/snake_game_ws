@@ -783,18 +783,17 @@ CMakeFiles/snake_qt.dir/src/snake_game.cpp.o: \
  /opt/ros/jazzy/include/rclcpp/rclcpp/parameter_map.hpp \
  /opt/ros/jazzy/include/rclcpp/rclcpp/parameter_event_handler.hpp \
  /opt/ros/jazzy/include/rclcpp/rclcpp/parameter_service.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/string.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__struct.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__builder.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__traits.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp \
- /opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/srv/empty.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/srv/detail/empty__struct.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/srv/detail/empty__builder.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/srv/detail/empty__traits.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/srv/detail/empty__type_support.hpp \
- /opt/ros/jazzy/include/std_srvs/std_srvs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/logger.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__struct.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__builder.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__traits.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/food_pose.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__struct.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__builder.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__traits.hpp \
+ /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.hpp \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/QPainter \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/qpainter.h \
  /usr/include/x86_64-linux-gnu/qt5/QtGui/qtextoption.h \

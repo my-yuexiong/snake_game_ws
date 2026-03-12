@@ -1,0 +1,31 @@
+[0.015s] Invoking command in '/home/yx/snake_game_ws/build/ros2_snake_qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yx/snake_game_ws/src/ros2_snake_qt -DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/ros2_snake_qt
+[0.031s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.249s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.270s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.276s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.283s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.292s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.354s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.354s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.415s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.460s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.473s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[0.494s] [31mCMake Error at CMakeLists.txt:20 (find_package):
+[0.495s]   By not providing "Findsnake_game_interfaces.cmake" in CMAKE_MODULE_PATH
+[0.495s]   this project has asked CMake to find a package configuration file provided
+[0.495s]   by "snake_game_interfaces", but CMake did not find one.
+[0.496s] 
+[0.496s]   Could not find a package configuration file provided by
+[0.496s]   "snake_game_interfaces" with any of the following names:
+[0.496s] 
+[0.496s]     snake_game_interfacesConfig.cmake
+[0.496s]     snake_game_interfaces-config.cmake
+[0.496s] 
+[0.496s]   Add the installation prefix of "snake_game_interfaces" to CMAKE_PREFIX_PATH
+[0.497s]   or set "snake_game_interfaces_DIR" to a directory containing one of the
+[0.497s]   above files.  If "snake_game_interfaces" provides a separate development
+[0.497s]   package or SDK, be sure it has been installed.
+[0.497s] 
+[0.497s] [0m
+[0.499s] -- Configuring incomplete, errors occurred!
+[0.515s] Invoked command in '/home/yx/snake_game_ws/build/ros2_snake_qt' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/yx/snake_game_ws/src/ros2_snake_qt -DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/ros2_snake_qt
