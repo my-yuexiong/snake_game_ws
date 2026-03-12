@@ -176,6 +176,8 @@ CMakeFiles/snake_game_interfaces_uninstall.dir/clean:
 # Target rules for target CMakeFiles/snake_game_interfaces.dir
 
 # All Build rule for target.
+CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/all
+CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/all
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_type_description.dir/all
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/all
@@ -183,8 +185,6 @@ CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__cpp.
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_cpp.dir/all
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
-CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/all
-CMakeFiles/snake_game_interfaces.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces.dir/build.make CMakeFiles/snake_game_interfaces.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces.dir/build.make CMakeFiles/snake_game_interfaces.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yx/snake_game_ws/build/snake_game_interfaces/CMakeFiles --progress-num= "Built target snake_game_interfaces"
@@ -499,9 +499,9 @@ CMakeFiles/ament_cmake_python_build_snake_game_interfaces_egg.dir/clean:
 # Target rules for target CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir
 
 # All Build rule for target.
+CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
-CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/build.make CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/build.make CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yx/snake_game_ws/build/snake_game_interfaces/CMakeFiles --progress-num=11,12,13 "Built target snake_game_interfaces__rosidl_generator_py"
@@ -527,11 +527,11 @@ CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/clean:
 # Target rules for target CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir
 
 # All Build rule for target.
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yx/snake_game_ws/build/snake_game_interfaces/CMakeFiles --progress-num=41,42 "Built target snake_game_interfaces_s__rosidl_typesupport_fastrtps_c"
@@ -557,11 +557,11 @@ CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/clean:
 # Target rules for target CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir
 
 # All Build rule for target.
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yx/snake_game_ws/build/snake_game_interfaces/CMakeFiles --progress-num=43,44 "Built target snake_game_interfaces_s__rosidl_typesupport_introspection_c"
@@ -587,10 +587,10 @@ CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/clean
 # Target rules for target CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir
 
 # All Build rule for target.
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
-CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/all
 CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: snake_game_interfaces__py/CMakeFiles/snake_game_interfaces__py.dir/all
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/all
+CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/all: CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/build.make CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yx/snake_game_ws/build/snake_game_interfaces/CMakeFiles --progress-num=39,40 "Built target snake_game_interfaces_s__rosidl_typesupport_c"

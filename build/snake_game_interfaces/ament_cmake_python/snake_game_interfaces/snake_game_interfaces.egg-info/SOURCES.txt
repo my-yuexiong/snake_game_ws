@@ -4,7 +4,3 @@ snake_game_interfaces.egg-info/PKG-INFO
 snake_game_interfaces.egg-info/SOURCES.txt
 snake_game_interfaces.egg-info/dependency_links.txt
 snake_game_interfaces.egg-info/top_level.txt
-snake_game_interfaces/msg/__init__.py
-snake_game_interfaces/msg/_logger.py
-snake_game_interfaces/srv/__init__.py
-snake_game_interfaces/srv/_food_pose.py

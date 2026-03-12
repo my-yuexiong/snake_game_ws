@@ -1,0 +1,12 @@
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/uninstall.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/snake_game_pkg_uninstall.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/snake_game.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/test.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/edit_cache.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/rebuild_cache.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/list_install_components.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/install.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/install/local.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/install/strip.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/snake_game_autogen_timestamp_deps.dir
+/home/yx/snake_game_ws/build/snake_game_pkg/CMakeFiles/snake_game_autogen.dir

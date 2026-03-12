@@ -1,0 +1,441 @@
+[0.000000] (-) TimerEvent: {}
+[0.000118] (-) JobUnselected: {'identifier': 'snake_expand_pkg'}
+[0.000136] (-) JobUnselected: {'identifier': 'snake_game_pkg'}
+[0.000156] (snake_game_interfaces) JobQueued: {'identifier': 'snake_game_interfaces', 'dependencies': OrderedDict()}
+[0.000166] (snake_game_interfaces) JobStarted: {'identifier': 'snake_game_interfaces'}
+[0.007860] (snake_game_interfaces) JobProgress: {'identifier': 'snake_game_interfaces', 'progress': 'cmake'}
+[0.008635] (snake_game_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/yx/snake_game_ws/src/snake_game_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/snake_game_interfaces'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/src/install:/home/yx/snake_game_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.069290] (snake_game_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099358] (-) TimerEvent: {}
+[0.132899] (snake_game_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.147490] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.202611] (-) TimerEvent: {}
+[0.303982] (-) TimerEvent: {}
+[0.321261] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.330432] (snake_game_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.336074] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.336721] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.355477] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.404417] (-) TimerEvent: {}
+[0.464257] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.472725] (snake_game_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.473786] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.474181] (snake_game_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.480002] (snake_game_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.504883] (-) TimerEvent: {}
+[0.605792] (snake_game_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.605933] (-) TimerEvent: {}
+[0.706795] (-) TimerEvent: {}
+[0.711575] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.796204] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.807396] (-) TimerEvent: {}
+[0.815130] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.836597] (snake_game_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.855154] (snake_game_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.907600] (-) TimerEvent: {}
+[0.929979] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.933839] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.008102] (-) TimerEvent: {}
+[1.036710] (snake_game_interfaces) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.059339] (snake_game_interfaces) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.109342] (snake_game_interfaces) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.109491] (-) TimerEvent: {}
+[1.155215] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.174861] (snake_game_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.182623] (snake_game_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.210129] (-) TimerEvent: {}
+[1.311688] (-) TimerEvent: {}
+[1.415153] (-) TimerEvent: {}
+[1.517032] (-) TimerEvent: {}
+[1.621727] (-) TimerEvent: {}
+[1.722667] (-) TimerEvent: {}
+[1.776359] (snake_game_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.823532] (-) TimerEvent: {}
+[1.924051] (-) TimerEvent: {}
+[2.025417] (-) TimerEvent: {}
+[2.126557] (-) TimerEvent: {}
+[2.228209] (-) TimerEvent: {}
+[2.330123] (-) TimerEvent: {}
+[2.424383] (snake_game_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.430696] (-) TimerEvent: {}
+[2.531271] (-) TimerEvent: {}
+[2.631475] (-) TimerEvent: {}
+[2.695412] (snake_game_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.700805] (snake_game_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[2.732360] (-) TimerEvent: {}
+[2.830296] (snake_game_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[2.833694] (-) TimerEvent: {}
+[2.934264] (-) TimerEvent: {}
+[3.034759] (-) TimerEvent: {}
+[3.136384] (-) TimerEvent: {}
+[3.237869] (-) TimerEvent: {}
+[3.282075] (snake_game_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[3.320446] (snake_game_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.322066] (snake_game_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.335452] (snake_game_interfaces) StdoutLine: {'line': b'-- Configuring done (3.3s)\n'}
+[3.339455] (-) TimerEvent: {}
+[3.396391] (snake_game_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[3.414132] (snake_game_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/yx/snake_game_ws/build/snake_game_interfaces\n'}
+[3.428674] (snake_game_interfaces) CommandEnded: {'returncode': 0}
+[3.429180] (snake_game_interfaces) JobProgress: {'identifier': 'snake_game_interfaces', 'progress': 'build'}
+[3.429652] (snake_game_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yx/snake_game_ws/build/snake_game_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/src/install:/home/yx/snake_game_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[3.440023] (-) TimerEvent: {}
+[3.518027] (snake_game_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[3.542322] (-) TimerEvent: {}
+[3.543445] (snake_game_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_snake_game_interfaces\n'}
+[3.642667] (-) TimerEvent: {}
+[3.744176] (-) TimerEvent: {}
+[3.796217] (snake_game_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[3.798462] (snake_game_interfaces) StdoutLine: {'line': b'creating snake_game_interfaces.egg-info\n'}
+[3.826669] (snake_game_interfaces) StdoutLine: {'line': b'writing snake_game_interfaces.egg-info/PKG-INFO\n'}
+[3.827983] (snake_game_interfaces) StdoutLine: {'line': b'writing dependency_links to snake_game_interfaces.egg-info/dependency_links.txt\n'}
+[3.828169] (snake_game_interfaces) StdoutLine: {'line': b'writing top-level names to snake_game_interfaces.egg-info/top_level.txt\n'}
+[3.828511] (snake_game_interfaces) StdoutLine: {'line': b"writing manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'\n"}
+[3.844798] (-) TimerEvent: {}
+[3.916591] (snake_game_interfaces) StdoutLine: {'line': b"reading manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'\n"}
+[3.917115] (snake_game_interfaces) StdoutLine: {'line': b'[  2%] Built target snake_game_interfaces__rosidl_generator_type_description\n'}
+[3.919983] (snake_game_interfaces) StdoutLine: {'line': b"writing manifest file 'snake_game_interfaces.egg-info/SOURCES.txt'\n"}
+[3.939658] (snake_game_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.946495] (-) TimerEvent: {}
+[3.988395] (snake_game_interfaces) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_snake_game_interfaces_egg\n'}
+[4.033152] (snake_game_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.047084] (-) TimerEvent: {}
+[4.150333] (-) TimerEvent: {}
+[4.251080] (-) TimerEvent: {}
+[4.351795] (-) TimerEvent: {}
+[4.452833] (-) TimerEvent: {}
+[4.554448] (-) TimerEvent: {}
+[4.656596] (-) TimerEvent: {}
+[4.668602] (snake_game_interfaces) StdoutLine: {'line': b'[  6%] Built target snake_game_interfaces__cpp\n'}
+[4.678973] (snake_game_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__functions.c.o\x1b[0m\n'}
+[4.688789] (snake_game_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__description.c.o\x1b[0m\n'}
+[4.755315] (snake_game_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__description.c.o\x1b[0m\n'}
+[4.756802] (-) TimerEvent: {}
+[4.802040] (snake_game_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/msg/detail/logger__type_support.c.o\x1b[0m\n'}
+[4.850070] (snake_game_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__functions.c.o\x1b[0m\n'}
+[4.857865] (-) TimerEvent: {}
+[4.917730] (snake_game_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_c.dir/rosidl_generator_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o\x1b[0m\n'}
+[4.959131] (-) TimerEvent: {}
+[5.035498] (snake_game_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libsnake_game_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[5.059609] (-) TimerEvent: {}
+[5.123292] (snake_game_interfaces) StdoutLine: {'line': b'[ 22%] Built target snake_game_interfaces__rosidl_generator_c\n'}
+[5.160648] (-) TimerEvent: {}
+[5.165769] (snake_game_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[5.166011] (snake_game_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.262337] (-) TimerEvent: {}
+[5.362725] (-) TimerEvent: {}
+[5.464325] (-) TimerEvent: {}
+[5.566193] (-) TimerEvent: {}
+[5.668158] (-) TimerEvent: {}
+[5.682577] (snake_game_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/snake_game_interfaces/msg/logger__type_support.cpp.o\x1b[0m\n'}
+[5.770307] (-) TimerEvent: {}
+[5.819322] (snake_game_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/snake_game_interfaces/srv/food_pose__type_support.cpp.o\x1b[0m\n'}
+[5.869455] (snake_game_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/snake_game_interfaces/msg/detail/logger__type_support.cpp.o\x1b[0m\n'}
+[5.872997] (-) TimerEvent: {}
+[5.974027] (-) TimerEvent: {}
+[5.985344] (snake_game_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[32m\x1b[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.077295] (-) TimerEvent: {}
+[6.129580] (snake_game_interfaces) StdoutLine: {'line': b'[ 36%] Built target snake_game_interfaces__rosidl_typesupport_c\n'}
+[6.164240] (snake_game_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.178389] (-) TimerEvent: {}
+[6.280342] (-) TimerEvent: {}
+[6.383089] (-) TimerEvent: {}
+[6.462798] (snake_game_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/snake_game_interfaces/srv/detail/food_pose__type_support.cpp.o\x1b[0m\n'}
+[6.483318] (-) TimerEvent: {}
+[6.584286] (-) TimerEvent: {}
+[6.669546] (snake_game_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/snake_game_interfaces/msg/logger__type_support.cpp.o\x1b[0m\n'}
+[6.684639] (-) TimerEvent: {}
+[6.786152] (-) TimerEvent: {}
+[6.886538] (-) TimerEvent: {}
+[6.957151] (snake_game_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.987218] (-) TimerEvent: {}
+[7.060665] (snake_game_interfaces) StdoutLine: {'line': b'[ 45%] Built target snake_game_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[7.087644] (-) TimerEvent: {}
+[7.136819] (snake_game_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.189242] (-) TimerEvent: {}
+[7.293503] (-) TimerEvent: {}
+[7.337183] (snake_game_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/snake_game_interfaces/srv/food_pose__type_support.cpp.o\x1b[0m\n'}
+[7.395036] (-) TimerEvent: {}
+[7.498311] (-) TimerEvent: {}
+[7.599489] (-) TimerEvent: {}
+[7.704671] (-) TimerEvent: {}
+[7.807575] (-) TimerEvent: {}
+[7.908474] (-) TimerEvent: {}
+[7.942710] (snake_game_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/snake_game_interfaces/msg/detail/logger__type_support_c.cpp.o\x1b[0m\n'}
+[8.012504] (-) TimerEvent: {}
+[8.113217] (-) TimerEvent: {}
+[8.213960] (-) TimerEvent: {}
+[8.297782] (snake_game_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.314438] (-) TimerEvent: {}
+[8.416302] (-) TimerEvent: {}
+[8.459606] (snake_game_interfaces) StdoutLine: {'line': b'[ 54%] Built target snake_game_interfaces__rosidl_typesupport_cpp\n'}
+[8.485312] (snake_game_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.516532] (-) TimerEvent: {}
+[8.617476] (-) TimerEvent: {}
+[8.661383] (snake_game_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/snake_game_interfaces/srv/detail/food_pose__type_support_c.cpp.o\x1b[0m\n'}
+[8.721147] (-) TimerEvent: {}
+[8.821498] (-) TimerEvent: {}
+[8.922074] (-) TimerEvent: {}
+[9.024418] (-) TimerEvent: {}
+[9.125215] (-) TimerEvent: {}
+[9.162554] (snake_game_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/snake_game_interfaces/msg/detail/dds_fastrtps/logger__type_support.cpp.o\x1b[0m\n'}
+[9.226372] (-) TimerEvent: {}
+[9.327495] (-) TimerEvent: {}
+[9.430658] (-) TimerEvent: {}
+[9.537861] (-) TimerEvent: {}
+[9.640467] (-) TimerEvent: {}
+[9.735020] (snake_game_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[9.741283] (-) TimerEvent: {}
+[9.844340] (-) TimerEvent: {}
+[9.945054] (-) TimerEvent: {}
+[10.046364] (-) TimerEvent: {}
+[10.105455] (snake_game_interfaces) StdoutLine: {'line': b'[ 63%] Built target snake_game_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[10.147427] (snake_game_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.147576] (-) TimerEvent: {}
+[10.249385] (-) TimerEvent: {}
+[10.351055] (-) TimerEvent: {}
+[10.356371] (snake_game_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/snake_game_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/snake_game_interfaces/srv/detail/dds_fastrtps/food_pose__type_support.cpp.o\x1b[0m\n'}
+[10.452158] (-) TimerEvent: {}
+[10.555410] (-) TimerEvent: {}
+[10.656345] (-) TimerEvent: {}
+[10.757285] (-) TimerEvent: {}
+[10.862421] (-) TimerEvent: {}
+[10.947123] (snake_game_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/msg/detail/logger__type_support.c.o\x1b[0m\n'}
+[10.962985] (-) TimerEvent: {}
+[11.063423] (-) TimerEvent: {}
+[11.079135] (snake_game_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/snake_game_interfaces/srv/detail/food_pose__type_support.c.o\x1b[0m\n'}
+[11.167468] (-) TimerEvent: {}
+[11.261635] (snake_game_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking C shared library libsnake_game_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.267954] (-) TimerEvent: {}
+[11.369213] (-) TimerEvent: {}
+[11.390792] (snake_game_interfaces) StdoutLine: {'line': b'[ 75%] Built target snake_game_interfaces__rosidl_typesupport_introspection_c\n'}
+[11.469485] (-) TimerEvent: {}
+[11.541674] (snake_game_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[11.570942] (-) TimerEvent: {}
+[11.671364] (-) TimerEvent: {}
+[11.707761] (snake_game_interfaces) StdoutLine: {'line': b'[ 77%] Built target snake_game_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[11.760265] (snake_game_interfaces) StdoutLine: {'line': b'[ 77%] Built target snake_game_interfaces\n'}
+[11.772123] (-) TimerEvent: {}
+[11.819333] (snake_game_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[11.872548] (-) TimerEvent: {}
+[11.973190] (-) TimerEvent: {}
+[12.074189] (-) TimerEvent: {}
+[12.177192] (-) TimerEvent: {}
+[12.277493] (-) TimerEvent: {}
+[12.358924] (snake_game_interfaces) StdoutLine: {'line': b'[ 79%] Built target snake_game_interfaces__py\n'}
+[12.379399] (-) TimerEvent: {}
+[12.415209] (snake_game_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/rosidl_generator_py/snake_game_interfaces/msg/_logger_s.c.o\x1b[0m\n'}
+[12.435912] (snake_game_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces__rosidl_generator_py.dir/rosidl_generator_py/snake_game_interfaces/srv/_food_pose_s.c.o\x1b[0m\n'}
+[12.480458] (-) TimerEvent: {}
+[12.587296] (-) TimerEvent: {}
+[12.688126] (-) TimerEvent: {}
+[12.732396] (snake_game_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libsnake_game_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[12.790760] (-) TimerEvent: {}
+[12.809510] (snake_game_interfaces) StdoutLine: {'line': b'[ 86%] Built target snake_game_interfaces__rosidl_generator_py\n'}
+[12.831796] (snake_game_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.897487] (-) TimerEvent: {}
+[12.911156] (snake_game_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[13.001843] (-) TimerEvent: {}
+[13.105310] (-) TimerEvent: {}
+[13.246468] (-) TimerEvent: {}
+[13.348617] (-) TimerEvent: {}
+[13.358763] (snake_game_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[13.371228] (snake_game_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.455664] (-) TimerEvent: {}
+[13.480211] (snake_game_interfaces) StdoutLine: {'line': b'[ 95%] Built target snake_game_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[13.564760] (-) TimerEvent: {}
+[13.595772] (snake_game_interfaces) StdoutLine: {'line': b'[ 95%] Built target snake_game_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[13.665059] (-) TimerEvent: {}
+[13.765713] (-) TimerEvent: {}
+[13.866322] (-) TimerEvent: {}
+[13.873477] (snake_game_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/snake_game_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[13.967371] (-) TimerEvent: {}
+[14.069142] (-) TimerEvent: {}
+[14.083708] (snake_game_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[14.169661] (-) TimerEvent: {}
+[14.172635] (snake_game_interfaces) StdoutLine: {'line': b'[100%] Built target snake_game_interfaces_s__rosidl_typesupport_c\n'}
+[14.219397] (snake_game_interfaces) CommandEnded: {'returncode': 0}
+[14.220266] (snake_game_interfaces) JobProgress: {'identifier': 'snake_game_interfaces', 'progress': 'install'}
+[14.231182] (snake_game_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yx/snake_game_ws/build/snake_game_interfaces'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/src/install:/home/yx/snake_game_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[14.268233] (snake_game_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[14.269886] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/rosidl_interfaces/snake_game_interfaces\n'}
+[14.269964] (-) TimerEvent: {}
+[14.270923] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.json\n'}
+[14.271229] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.json\n'}
+[14.271277] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.271378] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.271419] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/logger.h\n'}
+[14.272092] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[14.272154] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.272246] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__description.c\n'}
+[14.272288] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__functions.h\n'}
+[14.272338] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.h\n'}
+[14.272576] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.c\n'}
+[14.272772] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__functions.c\n'}
+[14.273212] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__struct.h\n'}
+[14.273330] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.274047] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/food_pose.h\n'}
+[14.274134] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.274178] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__functions.c\n'}
+[14.274335] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__description.c\n'}
+[14.274525] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.c\n'}
+[14.274767] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.h\n'}
+[14.274867] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__struct.h\n'}
+[14.275088] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__functions.h\n'}
+[14.275334] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/library_path.sh\n'}
+[14.275904] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/library_path.dsv\n'}
+[14.276209] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_c.so\n'}
+[14.277128] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_c.so" to ""\n'}
+[14.277190] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.277241] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.277273] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[14.277303] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.277343] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_fastrtps_c.h\n'}
+[14.277737] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.277795] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.277827] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[14.278556] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[14.278864] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[14.278990] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.279028] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.279537] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/logger.hpp\n'}
+[14.279638] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[14.279673] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.279727] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__struct.hpp\n'}
+[14.280269] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.hpp\n'}
+[14.280390] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__traits.hpp\n'}
+[14.280596] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__builder.hpp\n'}
+[14.280732] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.280878] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.280922] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__traits.hpp\n'}
+[14.282051] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__struct.hpp\n'}
+[14.282159] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__builder.hpp\n'}
+[14.282204] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.hpp\n'}
+[14.282481] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/food_pose.hpp\n'}
+[14.282622] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.282679] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.282781] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[14.283321] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.283402] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/dds_fastrtps\n'}
+[14.283589] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.283781] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.283849] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.285028] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/dds_fastrtps\n'}
+[14.285089] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[14.285122] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[14.285605] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[14.285653] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.285737] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.285770] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[14.285936] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.285992] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.c\n'}
+[14.286274] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_introspection_c.h\n'}
+[14.286516] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.286631] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.287013] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.c\n'}
+[14.287209] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_introspection_c.h\n'}
+[14.287484] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[14.288446] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[14.288511] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_c.so\n'}
+[14.288690] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[14.288788] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces\n'}
+[14.288900] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg\n'}
+[14.289002] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail\n'}
+[14.290112] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.290227] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/msg/detail/logger__type_support.cpp\n'}
+[14.290265] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv\n'}
+[14.290298] (snake_game_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail\n'}
+[14.290343] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__type_support.cpp\n'}
+[14.290420] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/include/snake_game_interfaces/snake_game_interfaces/srv/detail/food_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[14.290450] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[14.292197] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[14.292345] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_cpp.so\n'}
+[14.292638] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[14.292798] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/pythonpath.sh\n'}
+[14.292945] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/pythonpath.dsv\n'}
+[14.293208] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info\n'}
+[14.293331] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[14.293674] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[14.296083] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[14.296211] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[14.296259] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces\n'}
+[14.296350] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[14.296387] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[14.296472] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[14.296507] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg\n'}
+[14.296589] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger_s.c\n'}
+[14.296620] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger.py\n'}
+[14.296652] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/__init__.py\n'}
+[14.296735] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/_snake_game_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[14.296768] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv\n'}
+[14.296844] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose.py\n'}
+[14.296875] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose_s.c\n'}
+[14.297186] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/__init__.py\n'}
+[14.297497] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[14.297746] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so\n'}
+[14.297803] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/__init__.py\n'}
+[14.370194] (-) TimerEvent: {}
+[14.471419] (-) TimerEvent: {}
+[14.512638] (snake_game_interfaces) StdoutLine: {'line': b"Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces'...\n"}
+[14.512849] (snake_game_interfaces) StdoutLine: {'line': b"Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/__init__.py'...\n"}
+[14.513178] (snake_game_interfaces) StdoutLine: {'line': b"Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg'...\n"}
+[14.513222] (snake_game_interfaces) StdoutLine: {'line': b"Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/__init__.py'...\n"}
+[14.513260] (snake_game_interfaces) StdoutLine: {'line': b"Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/msg/_logger.py'...\n"}
+[14.513295] (snake_game_interfaces) StdoutLine: {'line': b"Listing '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv'...\n"}
+[14.513326] (snake_game_interfaces) StdoutLine: {'line': b"Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/__init__.py'...\n"}
+[14.513359] (snake_game_interfaces) StdoutLine: {'line': b"Compiling '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/srv/_food_pose.py'...\n"}
+[14.526822] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[14.530429] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[14.531145] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[14.531208] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[14.531333] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so\n'}
+[14.531635] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages/snake_game_interfaces/snake_game_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[14.531752] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_py.so\n'}
+[14.549024] (snake_game_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_interfaces/lib/libsnake_game_interfaces__rosidl_generator_py.so" to ""\n'}
+[14.549236] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.idl\n'}
+[14.549314] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.idl\n'}
+[14.549509] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/msg/Logger.msg\n'}
+[14.549591] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/srv/FoodPose.srv\n'}
+[14.549938] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/package_run_dependencies/snake_game_interfaces\n'}
+[14.550238] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/parent_prefix_path/snake_game_interfaces\n'}
+[14.550531] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/ament_prefix_path.sh\n'}
+[14.550845] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/ament_prefix_path.dsv\n'}
+[14.551156] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/path.sh\n'}
+[14.551414] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/environment/path.dsv\n'}
+[14.551548] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.bash\n'}
+[14.553080] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.sh\n'}
+[14.556581] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.zsh\n'}
+[14.557255] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/local_setup.dsv\n'}
+[14.557485] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/package.dsv\n'}
+[14.557656] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/ament_index/resource_index/packages/snake_game_interfaces\n'}
+[14.559522] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cExport.cmake\n'}
+[14.564286] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[14.564433] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[14.564552] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[14.564955] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_cppExport.cmake\n'}
+[14.565281] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[14.565535] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[14.565910] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[14.566234] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[14.566486] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[14.566684] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[14.568270] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[14.571765] (-) TimerEvent: {}
+[14.576145] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[14.578322] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[14.578551] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[14.579350] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_pyExport.cmake\n'}
+[14.579423] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/export_snake_game_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[14.581209] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[14.581285] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[14.581352] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[14.581424] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[14.581587] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[14.581640] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[14.581677] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[14.581775] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfacesConfig.cmake\n'}
+[14.582005] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake/snake_game_interfacesConfig-version.cmake\n'}
+[14.582404] (snake_game_interfaces) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/package.xml\n'}
+[14.585465] (snake_game_interfaces) CommandEnded: {'returncode': 0}
+[14.617931] (snake_game_interfaces) JobEnded: {'identifier': 'snake_game_interfaces', 'rc': 0}
+[14.619309] (-) EventReactorShutdown: {}

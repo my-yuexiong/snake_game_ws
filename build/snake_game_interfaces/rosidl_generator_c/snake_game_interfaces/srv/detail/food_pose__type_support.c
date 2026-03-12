@@ -4,10 +4,10 @@
 
 #include <string.h>
 
+#include "snake_game_interfaces/srv/detail/food_pose__struct.h"
+#include "snake_game_interfaces/srv/detail/food_pose__type_support.h"
 #include "snake_game_interfaces/srv/detail/food_pose__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
-#include "snake_game_interfaces/srv/detail/food_pose__type_support.h"
-#include "snake_game_interfaces/srv/detail/food_pose__struct.h"
 
 #ifdef __cplusplus
 extern "C"

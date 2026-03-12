@@ -1,0 +1,238 @@
+[0.000000] (-) TimerEvent: {}
+[0.000136] (-) JobUnselected: {'identifier': 'snake_expand_pkg'}
+[0.000156] (-) JobUnselected: {'identifier': 'snake_game_interfaces'}
+[0.000168] (snake_game_pkg) JobQueued: {'identifier': 'snake_game_pkg', 'dependencies': OrderedDict()}
+[0.000179] (snake_game_pkg) JobStarted: {'identifier': 'snake_game_pkg'}
+[0.017759] (snake_game_pkg) JobProgress: {'identifier': 'snake_game_pkg', 'progress': 'cmake'}
+[0.018581] (snake_game_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/yx/snake_game_ws/src/snake_game_pkg', '-DCMAKE_INSTALL_PREFIX=/home/yx/snake_game_ws/install/snake_game_pkg'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_pkg', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/install:/home/yx/snake_game_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099207] (-) TimerEvent: {}
+[0.179459] (snake_game_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199693] (-) TimerEvent: {}
+[0.259675] (snake_game_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.280273] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300179] (-) TimerEvent: {}
+[0.400916] (-) TimerEvent: {}
+[0.433423] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.441956] (snake_game_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.442814] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.443579] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.466383] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.501406] (-) TimerEvent: {}
+[0.602831] (-) TimerEvent: {}
+[0.705651] (-) TimerEvent: {}
+[0.796788] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.804202] (snake_game_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.804592] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.805055] (snake_game_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.806255] (-) TimerEvent: {}
+[0.822178] (snake_game_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.906501] (-) TimerEvent: {}
+[0.995794] (snake_game_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.007541] (-) TimerEvent: {}
+[1.109201] (-) TimerEvent: {}
+[1.139140] (snake_game_pkg) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.209557] (-) TimerEvent: {}
+[1.209817] (snake_game_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.234995] (snake_game_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.265683] (snake_game_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.294723] (snake_game_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.309738] (-) TimerEvent: {}
+[1.410296] (-) TimerEvent: {}
+[1.411720] (snake_game_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.419447] (snake_game_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.510549] (-) TimerEvent: {}
+[1.537886] (snake_game_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.570479] (snake_game_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.575493] (snake_game_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.610968] (-) TimerEvent: {}
+[1.682607] (snake_game_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[1.693333] (snake_game_pkg) StdoutLine: {'line': b'-- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)\n'}
+[1.711876] (-) TimerEvent: {}
+[1.719638] (snake_game_pkg) StdoutLine: {'line': b'-- Found snake_game_interfaces: 0.0.0 (/home/yx/snake_game_ws/install/snake_game_interfaces/share/snake_game_interfaces/cmake)\n'}
+[1.761177] (snake_game_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.813142] (-) TimerEvent: {}
+[1.869897] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.870585] (snake_game_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/yx/snake_game_ws/src/snake_game_pkg/include\n'}
+[1.870662] (snake_game_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.873166] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.873247] (snake_game_pkg) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[1.873511] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.874954] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.876586] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.877706] (snake_game_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.878132] (snake_game_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.883144] (snake_game_pkg) StdoutLine: {'line': b'-- Configuring done (1.8s)\n'}
+[1.913626] (-) TimerEvent: {}
+[1.938496] (snake_game_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.944254] (snake_game_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/yx/snake_game_ws/build/snake_game_pkg\n'}
+[1.963367] (snake_game_pkg) CommandEnded: {'returncode': 0}
+[1.964674] (snake_game_pkg) JobProgress: {'identifier': 'snake_game_pkg', 'progress': 'build'}
+[1.964738] (snake_game_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yx/snake_game_ws/build/snake_game_pkg', '--', '-j2', '-l2'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_pkg', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/install:/home/yx/snake_game_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.014101] (-) TimerEvent: {}
+[2.068047] (snake_game_pkg) StdoutLine: {'line': b'[  0%] Built target snake_game_autogen_timestamp_deps\n'}
+[2.093621] (snake_game_pkg) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target snake_game\x1b[0m\n'}
+[2.114897] (-) TimerEvent: {}
+[2.216692] (-) TimerEvent: {}
+[2.317286] (-) TimerEvent: {}
+[2.418622] (-) TimerEvent: {}
+[2.520455] (-) TimerEvent: {}
+[2.603574] (snake_game_pkg) StdoutLine: {'line': b'[ 16%] Built target snake_game_autogen\n'}
+[2.620746] (-) TimerEvent: {}
+[2.700541] (snake_game_pkg) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/snake_game.dir/src/main.cpp.o\x1b[0m\n'}
+[2.720906] (-) TimerEvent: {}
+[2.723755] (snake_game_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/snake_game.dir/snake_game_autogen/mocs_compilation.cpp.o\x1b[0m\n'}
+[2.821337] (-) TimerEvent: {}
+[2.922702] (-) TimerEvent: {}
+[3.023551] (-) TimerEvent: {}
+[3.124647] (-) TimerEvent: {}
+[3.226719] (-) TimerEvent: {}
+[3.327175] (-) TimerEvent: {}
+[3.427709] (-) TimerEvent: {}
+[3.529087] (-) TimerEvent: {}
+[3.629498] (-) TimerEvent: {}
+[3.730058] (-) TimerEvent: {}
+[3.833488] (-) TimerEvent: {}
+[3.934284] (-) TimerEvent: {}
+[4.043398] (-) TimerEvent: {}
+[4.144774] (-) TimerEvent: {}
+[4.271629] (-) TimerEvent: {}
+[4.372250] (-) TimerEvent: {}
+[4.473171] (-) TimerEvent: {}
+[4.576629] (-) TimerEvent: {}
+[4.677536] (-) TimerEvent: {}
+[4.778796] (-) TimerEvent: {}
+[4.883064] (-) TimerEvent: {}
+[4.994517] (-) TimerEvent: {}
+[5.245752] (-) TimerEvent: {}
+[5.346471] (-) TimerEvent: {}
+[5.447200] (-) TimerEvent: {}
+[5.549644] (-) TimerEvent: {}
+[5.650388] (-) TimerEvent: {}
+[5.751170] (-) TimerEvent: {}
+[5.852971] (-) TimerEvent: {}
+[5.954367] (-) TimerEvent: {}
+[6.058743] (-) TimerEvent: {}
+[6.161165] (-) TimerEvent: {}
+[6.266254] (-) TimerEvent: {}
+[6.369725] (-) TimerEvent: {}
+[6.473079] (-) TimerEvent: {}
+[6.574045] (-) TimerEvent: {}
+[6.677412] (-) TimerEvent: {}
+[6.778496] (-) TimerEvent: {}
+[6.881836] (-) TimerEvent: {}
+[6.983683] (-) TimerEvent: {}
+[7.087898] (-) TimerEvent: {}
+[7.190561] (-) TimerEvent: {}
+[7.291458] (-) TimerEvent: {}
+[7.393318] (-) TimerEvent: {}
+[7.494605] (-) TimerEvent: {}
+[7.598405] (-) TimerEvent: {}
+[7.700880] (-) TimerEvent: {}
+[7.802578] (-) TimerEvent: {}
+[7.903488] (-) TimerEvent: {}
+[8.008660] (-) TimerEvent: {}
+[8.109609] (-) TimerEvent: {}
+[8.211408] (-) TimerEvent: {}
+[8.312144] (-) TimerEvent: {}
+[8.413092] (-) TimerEvent: {}
+[8.514589] (-) TimerEvent: {}
+[8.616596] (-) TimerEvent: {}
+[8.717857] (-) TimerEvent: {}
+[8.819522] (-) TimerEvent: {}
+[8.857661] (snake_game_pkg) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/snake_game.dir/src/snake_game.cpp.o\x1b[0m\n'}
+[8.920406] (-) TimerEvent: {}
+[9.020960] (-) TimerEvent: {}
+[9.122707] (-) TimerEvent: {}
+[9.225303] (-) TimerEvent: {}
+[9.326143] (-) TimerEvent: {}
+[9.429451] (-) TimerEvent: {}
+[9.530558] (-) TimerEvent: {}
+[9.633761] (-) TimerEvent: {}
+[9.734773] (-) TimerEvent: {}
+[9.835545] (-) TimerEvent: {}
+[9.938018] (-) TimerEvent: {}
+[10.039608] (-) TimerEvent: {}
+[10.141307] (-) TimerEvent: {}
+[10.243386] (-) TimerEvent: {}
+[10.345700] (-) TimerEvent: {}
+[10.446679] (-) TimerEvent: {}
+[10.547414] (-) TimerEvent: {}
+[10.649009] (-) TimerEvent: {}
+[10.750222] (-) TimerEvent: {}
+[10.853432] (-) TimerEvent: {}
+[10.954741] (-) TimerEvent: {}
+[11.056181] (-) TimerEvent: {}
+[11.156727] (-) TimerEvent: {}
+[11.258545] (-) TimerEvent: {}
+[11.359101] (-) TimerEvent: {}
+[11.463158] (-) TimerEvent: {}
+[11.564715] (-) TimerEvent: {}
+[11.667991] (-) TimerEvent: {}
+[11.769729] (-) TimerEvent: {}
+[11.871146] (-) TimerEvent: {}
+[11.971973] (-) TimerEvent: {}
+[12.072937] (-) TimerEvent: {}
+[12.173988] (-) TimerEvent: {}
+[12.274517] (-) TimerEvent: {}
+[12.375506] (-) TimerEvent: {}
+[12.476619] (-) TimerEvent: {}
+[12.577486] (-) TimerEvent: {}
+[12.678164] (-) TimerEvent: {}
+[12.778928] (-) TimerEvent: {}
+[12.879573] (-) TimerEvent: {}
+[12.980687] (-) TimerEvent: {}
+[13.081501] (-) TimerEvent: {}
+[13.183296] (-) TimerEvent: {}
+[13.287584] (-) TimerEvent: {}
+[13.391791] (-) TimerEvent: {}
+[13.492690] (-) TimerEvent: {}
+[13.614008] (-) TimerEvent: {}
+[13.714394] (-) TimerEvent: {}
+[13.815009] (-) TimerEvent: {}
+[13.916625] (-) TimerEvent: {}
+[14.017316] (-) TimerEvent: {}
+[14.119847] (-) TimerEvent: {}
+[14.221503] (-) TimerEvent: {}
+[14.322098] (-) TimerEvent: {}
+[14.422722] (-) TimerEvent: {}
+[14.523744] (-) TimerEvent: {}
+[14.626839] (-) TimerEvent: {}
+[14.727322] (-) TimerEvent: {}
+[14.827696] (-) TimerEvent: {}
+[14.914309] (snake_game_pkg) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable snake_game\x1b[0m\n'}
+[14.928304] (-) TimerEvent: {}
+[15.030783] (-) TimerEvent: {}
+[15.134552] (-) TimerEvent: {}
+[15.236627] (-) TimerEvent: {}
+[15.338796] (-) TimerEvent: {}
+[15.439605] (-) TimerEvent: {}
+[15.541852] (-) TimerEvent: {}
+[15.643180] (-) TimerEvent: {}
+[15.748418] (snake_game_pkg) StdoutLine: {'line': b'[100%] Built target snake_game\n'}
+[15.748619] (-) TimerEvent: {}
+[15.766130] (snake_game_pkg) CommandEnded: {'returncode': 0}
+[15.766454] (snake_game_pkg) JobProgress: {'identifier': 'snake_game_pkg', 'progress': 'install'}
+[15.784318] (snake_game_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yx/snake_game_ws/build/snake_game_pkg'], 'cwd': '/home/yx/snake_game_ws/build/snake_game_pkg', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'yx', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/yx', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/yx/snake_game_ws/src', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2258', 'SYSTEMD_EXEC_PID': '2473', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '27845', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/yx/snake_game_ws/install:/home/yx/snake_game_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'yx', 'JOURNAL_STREAM': '9:25927', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yx', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/pc:@/tmp/.ICE-unix/2442,unix/pc:/tmp/.ICE-unix/2442', 'INVOCATION_ID': 'd4c6df22cfed4d259929e6fc7090c27e', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NHM6L3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-612d61aa58.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/yx/snake_game_ws/build/snake_game_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/yx/snake_game_ws/install/snake_game_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/yx/snake_game_ws/src/install/snake_game_pkg:/home/yx/snake_game_ws/install/snake_game_interfaces:/home/yx/snake_game_ws/install/snake_expand_pkg:/home/yx/snake_game_ws/install/ros2_snake_qt:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[15.796631] (snake_game_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.797734] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/lib/snake_game_pkg/snake_game\n'}
+[15.798701] (snake_game_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/yx/snake_game_ws/install/snake_game_pkg/lib/snake_game_pkg/snake_game" to ""\n'}
+[15.798801] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/launch\n'}
+[15.799398] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/launch/snake.launch.py\n'}
+[15.799834] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/package_run_dependencies/snake_game_pkg\n'}
+[15.800204] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/parent_prefix_path/snake_game_pkg\n'}
+[15.800717] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/ament_prefix_path.sh\n'}
+[15.802576] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/ament_prefix_path.dsv\n'}
+[15.802643] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/path.sh\n'}
+[15.802692] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/path.dsv\n'}
+[15.802730] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.bash\n'}
+[15.802763] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.sh\n'}
+[15.802794] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.zsh\n'}
+[15.802824] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.dsv\n'}
+[15.802853] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/package.dsv\n'}
+[15.802886] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/packages/snake_game_pkg\n'}
+[15.802915] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/cmake/snake_game_pkgConfig.cmake\n'}
+[15.802944] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/cmake/snake_game_pkgConfig-version.cmake\n'}
+[15.803625] (snake_game_pkg) StdoutLine: {'line': b'-- Installing: /home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/package.xml\n'}
+[15.805714] (snake_game_pkg) CommandEnded: {'returncode': 0}
+[15.822367] (snake_game_pkg) JobEnded: {'identifier': 'snake_game_pkg', 'rc': 0}
+[15.822890] (-) EventReactorShutdown: {}

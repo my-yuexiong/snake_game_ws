@@ -1,0 +1,17 @@
+/home/yx/snake_game_ws/install/snake_game_pkg/lib/snake_game_pkg/snake_game
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/launch/snake.launch.py
+/home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/package_run_dependencies/snake_game_pkg
+/home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/parent_prefix_path/snake_game_pkg
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/ament_prefix_path.sh
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/ament_prefix_path.dsv
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/path.sh
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/environment/path.dsv
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.bash
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.sh
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.zsh
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/local_setup.dsv
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/package.dsv
+/home/yx/snake_game_ws/install/snake_game_pkg/share/ament_index/resource_index/packages/snake_game_pkg
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/cmake/snake_game_pkgConfig.cmake
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/cmake/snake_game_pkgConfig-version.cmake
+/home/yx/snake_game_ws/install/snake_game_pkg/share/snake_game_pkg/package.xml
